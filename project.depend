@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1796749424 source:c:\users\aleks\documents\school_project_cpp\project\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<string>
+	<windows.h>
+
+1796807678 source:c:\users\teb\downloads\school-project-tskmngr-main\school-project-tskmngr-main\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<string>
+
